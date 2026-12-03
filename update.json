@@ -1,13 +1,13 @@
 {
-  "version": "1.2.6",
-  "versionCode": 12,
+  "version": "1.2.7",
+  "versionCode": 13,
   "titulo": "¡Nueva versión disponible!",
   "cambios": [
-    "Productos tiene dos pestañas con icono: Productos y Ropa",
-    "Las pestañas aparecen al desplazarte hacia arriba en la sección de Productos",
-    "Nueva pestaña de Ropa para los artículos que se venden en la tienda",
-    "Mejoras de estabilidad en la sección de Productos"
+    "Panel admin: botón Seleccionar para elegir si el artículo va en Productos o en Ropa (✔️ en la elegida)",
+    "Panel admin: el catálogo se divide en pestañas Productos y Ropa, como en la tienda",
+    "Editar un artículo ahora también permite cambiar su pestaña",
+    "Ropa tiene su propio mensaje de WhatsApp"
   ],
-  "enlace": "https://github.com/rayanreynor48-lgtm/Tumbados-Barber/releases/download/v1.2.6/Tumbados-Barber.apk",
+  "enlace": "https://github.com/rayanreynor48-lgtm/Tumbados-Barber/releases/download/v1.2.7/Tumbados-Barber.apk",
   "tamano": ""
 }
